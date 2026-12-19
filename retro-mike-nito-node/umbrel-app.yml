@@ -1,13 +1,13 @@
 manifestVersion: 1
 id: retro-mike-nito-node
 name: Nitocoin (NITO) Node
-tagline: Nitocoin Node. This is a general node app for Wojakcoin and can be used to in conjunction with mining pool software to solo mine, or just be ran standalone to help contribute to the Wojakcoin network.
+tagline: Run a Nito node for solo mining
 icon: https://miningpoolstats.stream/ico/nitocoin.webp
 category: Mining Nodes
-version: "1.0.0"
+version: "4.2.0"
 port: 5021
 description: |
-  Nitocoin Node. This is a general node app for Wojakcoin and can be used to in conjunction with mining pool software to solo mine, or just be ran standalone to help contribute to the Wojakcoin network.
+  Run Nito Core on Umbrel to validate transactions and blocks on the Nito network. Connect compatible mining pool software to mine solo. Open the app to view the node logs.
 
   If you find this app useful, please consider donating
 
@@ -21,8 +21,12 @@ repo: https://github.com/TheRetroMike/Nito-core
 support: https://github.com/TheRetroMike/Nito-core
 gallery:
   - icon: https://miningpoolstats.stream/ico/nitocoin.webp
-releaseNotes: >-
-  2026.03.28 - Initial Release
+releaseNotes: |-
+  Updates Nito Core from 3.0.1 to 4.2.0. Upgrade before Orchard activates at mainnet block 1,165,432, even if you only use transparent mining payouts.
+
+  Back up your wallet before updating. This update keeps the existing data directory, pruning settings and mining software connections. Wait for the node to finish syncing before resuming mining.
+
+  https://github.com/NitoNetwork/Nito-core/releases/tag/v4.2.0
 dependencies: []
 path: ""
 defaultUsername: ""
